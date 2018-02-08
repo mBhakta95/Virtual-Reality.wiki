@@ -2,4 +2,4 @@
 ### Mayur Bhakta
 ### Topic: ENGAGE-Social and Educational Platform
 ### To access the slides click [here](http://slides.com/mayurbhakta/engage)
-### [PDF link](file:///C:/Users/Mayur%20Bhakta/Documents/VirtualReality/Student-Choice/CS4331%20StudentChoiceReport.pdf)
+### [PDF link](https://drive.google.com/open?id=1xdVncvXTXPfjYCnAwgHY8L7MFhfAO5Y9LroN-CLSlts) to access the report
